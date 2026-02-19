@@ -13,7 +13,7 @@ When a gesture is detected, the corresponding image will appear beside the webca
 
 ## Requirements
 
-Make sure you have **Python 3.8+** installed.
+Make sure you have **Python 3.8+** installed
 
 Install all dependencies using:
 ```bash
